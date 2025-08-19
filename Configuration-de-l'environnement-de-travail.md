@@ -44,6 +44,14 @@ Pour finir, pour obtenir le chemin d'accès de où sont globalement installés l
 
 <img width="405" height="39" alt="image" src="https://github.com/user-attachments/assets/6fcc3609-d2d9-44dc-8384-a6ba553db18d" />
 
+## Chemins d'accès 
+| Logiciel | Chemins d'accès |
+|---|---|
+| node.js | C:\Users\pw35rtf\AppData\Roaming\npm\node_modules |
+| npm | C:\Users\pw35rtf\AppData\Roaming\npm |
+| webstorm | C:\Users\pw35rtf\AppData\Roaming\JetBrains\WebStorm2025.2 |
+| Git | C:\Program Files\Git |
+
 
 
 
