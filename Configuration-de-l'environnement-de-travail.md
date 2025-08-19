@@ -26,7 +26,7 @@ Suite à une installation réalisée lors d'un autre cours, git était déja ins
 
 <img width="209" height="35" alt="image" src="https://github.com/user-attachments/assets/90c69d6c-5f0d-41ca-a1e2-3277a2360c81" />
 
-Si le logiciel n'est pas encore installé, il suffit de se rendre sur le site officiel de [Git-SCM](https://git-scm.com/) et de télécharger la dernière version de l'installateur git (la version LTS directement affichée sur la page d'accueil)
+Si le logiciel n'est pas encore installé, il suffit de se rendre sur le site officiel de [Git-SCM](https://git-scm.com/) et de télécharger la dernière version de l'installateur git (la version LTS directement téléchargeable sur la page d'accueil)
 
 ### npm
 
