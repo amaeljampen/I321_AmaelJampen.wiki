@@ -40,5 +40,10 @@ Ensuite, pour vérifier que npm soit bien installé et que se soit la version so
 
 <img width="137" height="50" alt="image" src="https://github.com/user-attachments/assets/a1d03348-ce3c-48f2-b6c5-d4a275108f1a" />
 
+Pour finir, pour obtenir le chemin d'accès de où sont globalement installés les packages, il suffit d'entrer la commande suivante "npm ls -g"
+
+<img width="405" height="39" alt="image" src="https://github.com/user-attachments/assets/6fcc3609-d2d9-44dc-8384-a6ba553db18d" />
+
+
 
 
