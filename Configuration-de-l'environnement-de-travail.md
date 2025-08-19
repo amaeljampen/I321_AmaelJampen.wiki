@@ -3,7 +3,7 @@
 
 ### Webstorm
 
-Pour l'installation de l'IDE Webstorm, se rendre sur le site officiel [Jetbrains](https://www.jetbrains.com/webstorm/) (producteur de l'IDE), afin de télécharger l'installateur.
+Pour l'installation de l'IDE Webstorm, il suffit de se rendre sur le site officiel [Jetbrains](https://www.jetbrains.com/webstorm/) (producteur de l'IDE), afin de télécharger l'installateur.
 
 Après l'installation de l'IDE, la version est affichée en haut à gauche de la page ou lors du lancement de l'application.
 
@@ -11,7 +11,7 @@ Après l'installation de l'IDE, la version est affichée en haut à gauche de la
 
 ### Node.js
 
-Pour l'installation de la plateforme de développement node.js, je me suis rendu sur le site oficiel de [Node.js](https://nodejs.org/fr/download), là ou j'ai pu choisir parmi les diffèrentes version de node.js, j'ai donc téléchargé la dernière version de l'installateur de node.js (qui était séléctionnée par défaut et étant indiquée comme LTS, pour latest).
+Pour l'installation de la plateforme de développement node.js, il suffit de se rendre sur le site oficiel de [Node.js](https://nodejs.org/fr/download), là ou les diffèrentes version de node.js sont disponible, la dernière version a pu être téléchargée de l'installateur de node.js (qui était séléctionnée par défaut et étant indiquée comme LTS, pour latest).
 
 <img width="488" height="107" alt="image" src="https://github.com/user-attachments/assets/34dbf4b8-12ca-4980-a919-deffd9272258" />
 
@@ -22,11 +22,13 @@ Pour vérifier l'installation ainsi que la version, il suffit de taper dans le t
 
 ### Git
 
-Suite à une installation réalisée lors d'un autre cours, git était déja installé sur ma machine, pour vérifier qu'il s'agissait bien d'une des versions souhaitée, j'ai tapé la commande "git --version" permettant d'obtenir la version du logiciel, celle-ci étant 2.45.1 (donc 2.51.0 ou ultérieure).
+Suite à une installation réalisée lors d'un autre cours, git était déja installé sur la machine, pour vérifier qu'il s'agissait bien d'une des versions souhaitée, la commande "git --version" permettant d'obtenir la version du logiciel a été entrée, celle-ci étant 2.45.1 (donc pas 2.51.0 ou ultérieure).
 
 <img width="209" height="35" alt="image" src="https://github.com/user-attachments/assets/90c69d6c-5f0d-41ca-a1e2-3277a2360c81" />
 
-Si le logiciel n'est pas encore installé, il suffit de se rendre sur le site officiel de [Git-SCM](https://git-scm.com/) et de télécharger la dernière version de l'installateur git (la version LTS directement téléchargeable sur la page d'accueil)
+Si le logiciel n'est pas encore installé ou que la version souhaitée n'est pas celle installée, il suffit de se rendre sur le site officiel de [Git-SCM](https://git-scm.com/) et de télécharger la dernière version de l'installateur git (la version LTS directement téléchargeable sur la page d'accueil)
+
+<img width="218" height="38" alt="image" src="https://github.com/user-attachments/assets/e62cac3f-3e52-46ec-b40b-4de77b6aa3d6" />
 
 ### npm
 
