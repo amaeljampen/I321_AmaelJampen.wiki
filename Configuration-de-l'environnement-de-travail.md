@@ -11,7 +11,7 @@ Après l'installation de l'IDE, la version est affichée en haut à gauche de la
 
 ### Node.js
 
-Pour l'installation de la plateforme de développement node.js, il suffit de se rendre sur le site oficiel de [Node.js](https://nodejs.org/fr/download), là ou les diffèrentes version de node.js sont disponible, la dernière version a pu être téléchargée de l'installateur de node.js (qui était séléctionnée par défaut et étant indiquée comme LTS, pour latest).
+Pour l'installation de la plateforme de développement node.js, il suffit de se rendre sur le site oficiel de [Node.js](https://nodejs.org/fr/download), là ou les diffèrentes version de node.js sont disponible, la dernière version a pu être téléchargée de l'installateur de node.js (qui était séléctionnée par défaut et étant indiquée comme LTS.
 
 <img width="488" height="107" alt="image" src="https://github.com/user-attachments/assets/34dbf4b8-12ca-4980-a919-deffd9272258" />
 
