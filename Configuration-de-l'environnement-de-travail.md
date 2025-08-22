@@ -52,7 +52,7 @@ Pour finir, pour obtenir le chemin d'accès de où sont globalement installés l
 | webstorm | C:\Users\pw35rtf\AppData\Roaming\JetBrains\WebStorm2025.2 |
 | Git | C:\Program Files\Git |
 
-### Initialisation d'un projet et installation d'express
+## Initialisation d'un projet et installation d'express
 
 Après avoir cloner le dossier du repos sur le C:, création d'un projet à l’intérieur de celui-ci puis test d'un petit bout de code JS pour vérifier l'environnement de développement. 
 
