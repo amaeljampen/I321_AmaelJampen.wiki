@@ -15,14 +15,14 @@ Pour l'installation de la plateforme de développement node.js, il suffit de se 
 
 <img width="488" height="107" alt="image" src="https://github.com/user-attachments/assets/34dbf4b8-12ca-4980-a919-deffd9272258" />
 
-Pour vérifier l'installation ainsi que la version, il suffit de taper dans le terminal de commande la commande "node -v".
+Pour vérifier l'installation ainsi que la version, il suffit de taper dans le terminal de commande la commande `node -v`.
 
 <img width="153" height="48" alt="image" src="https://github.com/user-attachments/assets/438834fa-90d1-4b26-9ce6-6b91478cc6d1" />
 
 
 ### Git
 
-Suite à une installation réalisée lors d'un autre cours, git était déja installé sur la machine, pour vérifier qu'il s'agissait bien d'une des versions souhaitée, la commande "git --version" permettant d'obtenir la version du logiciel a été entrée, celle-ci étant 2.45.1 (donc pas 2.51.0 ou ultérieure).
+Suite à une installation réalisée lors d'un autre cours, git était déja installé sur la machine, pour vérifier qu'il s'agissait bien d'une des versions souhaitée, la commande `git --version` permettant d'obtenir la version du logiciel a été entrée, celle-ci étant 2.45.1 (donc pas 2.51.0 ou ultérieure).
 
 <img width="209" height="35" alt="image" src="https://github.com/user-attachments/assets/90c69d6c-5f0d-41ca-a1e2-3277a2360c81" />
 
@@ -32,24 +32,24 @@ Si le logiciel n'est pas encore installé ou que la version souhaitée n'est pas
 
 ### npm
 
-Pour installer la dernière version du gestionnaire de paquets npm, il suffit de taper la commande "npm -install -g npm" trouvée sur le site officiel de [npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
+Pour installer la dernière version du gestionnaire de paquets npm, il suffit de taper la commande `npm -install -g npm` trouvée sur le site officiel de [npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm).
 
 <img width="473" height="121" alt="image" src="https://github.com/user-attachments/assets/b8d220ff-a9e2-4182-862f-1e571d2a2687" />
 
-Ensuite, pour vérifier que npm soit bien installé et que se soit la version soit celle souhaitée, il suffit d'entrer la commande "npm -v".
+Ensuite, pour vérifier que npm soit bien installé et que se soit la version soit celle souhaitée, il suffit d'entrer la commande `npm -v`.
 
 <img width="137" height="50" alt="image" src="https://github.com/user-attachments/assets/a1d03348-ce3c-48f2-b6c5-d4a275108f1a" />
 
-Pour finir, pour obtenir le chemin d'accès de où sont globalement installés les packages, il suffit d'entrer la commande suivante "npm ls -g"
+Pour finir, pour obtenir le chemin d'accès de où sont globalement installés les packages, il suffit d'entrer la commande suivante `npm ls -g`
 
 <img width="405" height="39" alt="image" src="https://github.com/user-attachments/assets/6fcc3609-d2d9-44dc-8384-a6ba553db18d" />
 
 ## Chemins d'accès 
 | Logiciel | Chemins d'accès |
 |---|---|
-| node.js | C:\Users\pw35rtf\AppData\Roaming\npm\node_modules |
-| npm | C:\Users\pw35rtf\AppData\Roaming\npm |
-| webstorm | C:\Users\pw35rtf\AppData\Roaming\JetBrains\WebStorm2025.2 |
+| node.js | C:\Users\<UserName>\AppData\Roaming\npm\node_modules |
+| npm | C:\Users\<UserName>\AppData\Roaming\npm |
+| webstorm | C:\Users\<UserName>\AppData\Roaming\JetBrains\WebStorm2025.2 |
 | Git | C:\Program Files\Git |
 
 ## Initialisation d'un projet et installation d'express
