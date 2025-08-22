@@ -52,6 +52,31 @@ Pour finir, pour obtenir le chemin d'accès de où sont globalement installés l
 | webstorm | C:\Users\pw35rtf\AppData\Roaming\JetBrains\WebStorm2025.2 |
 | Git | C:\Program Files\Git |
 
+### Initialisation d'un projet et installation d'express
+
+Après avoir cloner le dossier du repos sur le C:, création d'un projet à l’intérieur de celui-ci puis test d'un petit bout de code JS pour vérifier l'environnement de développement. 
+
+De façon à installer express sur le projet, il suffit d'entrer la commande `npm install express --save` disponible sur le site officiel d'[express](https://expressjs.com/) qui permet d'installer sa dernière version.
+
+Pour finir, afin que des fichiers lourds et inutiles soient installé sur le github, il suffit de créer un fichier nommé ".gitignore" dont le contenu ne va pas être pris en compte lors des commits suivants. Le fichier doit contenir les différents chemins d'accès des dossiers ne nécessitant pas d’être copiés sur le github, en l'occurrence, le dossier "node_modules" n'est pas nécessaire parce que le package qu'il contient sont indiqué dans le fichier "package-lock.json".
+
+Pour tester que express soit bien fonctionnel sur le projet, un petit bout de code est disponible sur le site d'express qui permet de lancer l'application pour vérifier son fonctionnement:
+
+```JS
+const express = require('express')
+const app = express()
+const port = 3000
+
+app.get('/', (req, res) => {
+  res.send('Hello World!')
+})
+
+app.listen(port, () => {
+  console.log(`Example app listening on port ${port}`)
+})
+```
+
+
 
 
 
