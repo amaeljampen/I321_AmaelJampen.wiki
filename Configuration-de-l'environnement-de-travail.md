@@ -47,9 +47,9 @@ Pour finir, pour obtenir le chemin d'accès de où sont globalement installés l
 ## Chemins d'accès 
 | Logiciel | Chemins d'accès |
 |---|---|
-| node.js | C:\Users\<UserName>\AppData\Roaming\npm\node_modules |
-| npm | C:\Users\<UserName>\AppData\Roaming\npm |
-| webstorm | C:\Users\<UserName>\AppData\Roaming\JetBrains\WebStorm2025.2 |
+| node.js | C:\Users\ <UserName>\AppData\Roaming\npm\node_modules |
+| npm | C:\Users\ <UserName>\AppData\Roaming\npm |
+| webstorm | C:\Users\ <UserName>\AppData\Roaming\JetBrains\WebStorm2025.2 |
 | Git | C:\Program Files\Git |
 
 ## Initialisation d'un projet et installation d'express
