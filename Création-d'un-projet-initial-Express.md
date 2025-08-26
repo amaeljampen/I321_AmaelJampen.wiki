@@ -4,5 +4,11 @@ Créer un projet Express peut directement être fait sur lors de la création du
 
 <img width="805" height="443" alt="image" src="https://github.com/user-attachments/assets/40fc1585-612f-484d-93d8-3d757e59c42d" />
 
+Ensuite, afin que des fichiers lourds et inutiles soient installé sur le github, il suffit de créer un fichier nommé ".gitignore" dont le contenu ne va pas être pris en compte lors des commits suivants. Le fichier doit contenir les différents chemins d'accès des dossiers ne nécessitant pas d’être copiés sur le github, en l'occurrence, le dossier "node_modules" n'est pas nécessaire parce que le package qu'il contient sont indiqué dans le fichier "package-lock.json".
+
+Pour vérifier le bon fonctionnement du projet, il suffit de le lancer et de se rendre sur le localhost du port entré dans le projet (par défaut 3000). 
+
+
+
 
 
