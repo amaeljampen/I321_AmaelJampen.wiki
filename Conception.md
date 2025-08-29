@@ -8,7 +8,8 @@ Voici les diffèrentes routes nécessaires à un projet concernant la gestion de
 | GET | Récupèrer toutes les pizzas | GET /pizzas |
 | GET | Récupèrer une pizza selon son ID | GET /pizzas/17 |
 | POST | Ajouter une pizza | POST /pizzas |
-| PATCH | Modifier un pizza existante | PATCH /pizzas/17 --> Avec corps JSON contenant les modification |
+| PATCH | Modifier partiellement un pizza existante (un seul attribut par exemple) | PATCH /pizzas/17 --> Avec corps JSON contenant les modification |
+| PUT| Modifier complétement un pizza existante | PATCH /pizzas/17 --> Avec corps JSON contenant les modification |
 | DELETE | Supprimer une pizza | DELETE /pizzas/17 |
 
 ## Conception DB
