@@ -27,5 +27,10 @@ Voici les diffèrentes routes nécessaires à un projet concernant la gestion de
 <img width="431" height="71" alt="I321_diagrammeMCD drawio" src="https://github.com/user-attachments/assets/158000ea-bba0-4013-a01f-4dea22920a29" />
 <img width="738" height="210" alt="I321_diagrammeMLD" src="https://github.com/user-attachments/assets/9f89a82b-7318-4c0d-bf9a-28dc822e1156" />
 
+## Diagramme UML post pizza
+
+<img width="971" height="500" alt="I321_UML" src="https://github.com/user-attachments/assets/3eff4acd-df42-481c-8bf6-561648c94948" />
+
+
 
 
