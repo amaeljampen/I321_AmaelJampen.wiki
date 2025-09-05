@@ -29,8 +29,7 @@ Voici les diffèrentes routes nécessaires à un projet concernant la gestion de
 
 ## Diagramme UML post pizza
 
-<img width="971" height="500" alt="I321_UML" src="https://github.com/user-attachments/assets/3eff4acd-df42-481c-8bf6-561648c94948" />
-
+<img width="852" height="634" alt="I321_ConceptionUML" src="https://github.com/user-attachments/assets/3bcec86f-2215-4519-9508-c2cb50238632" />
 
 
 
