@@ -18,8 +18,8 @@ Voici les diffèrentes routes nécessaires à un projet concernant la gestion de
 |---|---|---|
 | GET | Récupèrer toutes les ingrédients| GET /Ingredients|
 | GET | Récupèrer un ingrédient selon son ID | GET /Ingredients/17 |
-| POST | Ajouter un ingrédient | POST /pizzas |
-| PATCH | Modifier partiellement un ingrédient existant (un seul attribut par exemple) | PATCH /pizzas/17 --> Avec corps JSON contenant les modification |
+| POST | Ajouter un ingrédient | POST /Ingredients|
+| PATCH | Modifier partiellement un ingrédient existant (un seul attribut par exemple) | PATCH /Ingredients/17 --> Avec corps JSON contenant les modification |
 | PUT| Modifier complétement un ingrédient existant | PATCH /Ingredients/17 --> Avec corps JSON contenant les modification |
 | DELETE | Supprimer un ingrédient| DELETE /Ingredients/17 |
 
